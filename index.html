@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d12">
+  <title>CSS Button hover Animation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>CSS Button hover Animation</h1>
+
+    <section class="demo-list" aria-label="CSS button hover examples">
+      <article class="demo-card">
+        <div class="preview">
+          <span class="effect-name">GLOW FILL</span>
+          <button class="btn btn1" type="button">Explore More</button>
+        </div>
+        <div class="code-panel">
+          <h2>CSS · Glow Fill</h2>
+          <pre><code>.btn1 {
+  padding: 15px 40px;
+  border: 1px solid #00e5ff;
+  border-radius: 50px;
+  background: transparent;
+  color: #00e5ff;
+  cursor: pointer;
+  transition: .4s;
+}
+
+.btn1:hover {
+  color: #071014;
+  box-shadow: 0 0 20px #00e5ff;
+  transform: translateY(-5px);
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <span class="effect-name">LIQUID FILL</span>
+          <button class="btn btn2" type="button">Discover</button>
+        </div>
+        <div class="code-panel">
+          <h2>CSS · Liquid Fill</h2>
+          <pre><code>.btn2 {
+  padding: 15px 42px;
+  border: 2px solid #ff4d8d;
+  border-radius: 10px;
+  background: transparent;
+  color: #ff4d8d;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.btn2::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  width: 350px;
+  height: 350px;
+  border-radius: 40%;
+  background: #ff4d8d;
+  transform: translateX(-50%);
+  transition: top .55s ease;
+  z-index: -1;
+}
+
+.btn2:hover::before { top: -100px; }
+.btn2:hover { color: #fff; }</code></pre>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <span class="effect-name">ELECTRIC BORDER</span>
+          <button class="btn electric" type="button">Launch Now</button>
+        </div>
+        <div class="code-panel">
+          <h2>CSS · Electric Border</h2>
+          <pre><code>.electric {
+  position: relative;
+  padding: 16px 45px;
+  border: 0;
+  border-radius: 12px;
+  background: #090b10;
+  color: #fff;
+  isolation: isolate;
+}
+
+.electric::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: linear-gradient(
+    90deg, #00eaff, #8a5cff, #00eaff
+  );
+  filter: blur(8px);
+  opacity: 0;
+  z-index: -1;
+  transition: .35s;
+}
+
+.electric:hover::before { opacity: 1; }</code></pre>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <span class="effect-name">3D PRESS</span>
+          <button class="btn btn4" type="button">Click Me</button>
+        </div>
+        <div class="code-panel">
+          <h2>CSS · 3D Press</h2>
+          <pre><code>.btn4 {
+  padding: 16px 45px;
+  border: 0;
+  border-radius: 10px;
+  background: #5865f2;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 7px #303a9e;
+  transition: .15s;
+}
+
+.btn4:hover {
+  transform: translateY(5px);
+  box-shadow: 0 2px #303a9e;
+}
+
+.btn4:active {
+  transform: translateY(7px);
+  box-shadow: 0 0 #303a9e;
+}</code></pre>
+        </div>
+      </article>
+
+      <article class="demo-card">
+        <div class="preview">
+          <span class="effect-name">MOVING GRADIENT</span>
+          <button class="btn btn5" type="button">Get Started</button>
+        </div>
+        <div class="code-panel">
+          <h2>CSS · Moving Gradient</h2>
+          <pre><code>.btn5 {
+  padding: 16px 45px;
+  border: 0;
+  border-radius: 50px;
+  background: linear-gradient(
+    90deg,
+    #ff0080,
+    #7928ca,
+    #00d4ff,
+    #ff0080
+  );
+  background-size: 300%;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn5:hover {
+  animation: gradient 1.5s linear infinite;
+  transform: scale(1.06);
+}
+
+@keyframes gradient {
+  to { background-position: 300%; }
+}</code></pre>
+        </div>
+      </article>
+    </section>
+    <footer>Hover over each button to preview the effect.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
